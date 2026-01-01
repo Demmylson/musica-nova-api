@@ -1,0 +1,8 @@
+APP_NAME = "Música Nova"
+VERSION = "1.0.0"
+
+DEFAULT_LANGUAGE = "pt"
+DEFAULT_BPM = 120
+DEFAULT_KEY = "C"
+
+SUPPORTED_FORMATS = ["mp3", "wav", "midi"]
